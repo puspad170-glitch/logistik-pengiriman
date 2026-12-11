@@ -1,3 +1,4 @@
+
 """Titik masuk aplikasi: python main.py [file_database]"""
 import sys
 
