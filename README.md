@@ -214,7 +214,7 @@ erDiagram
 
 Tampilan awal aplikasi berisi dashboard ringkasan dan pilihan menu utama.
 
-![Menu Utama](screenshots/menu_utama/menu_utama.png)
+![Menu Utama](screenshots/kelola_paket/menu_utama.png)
 
 ---
 
